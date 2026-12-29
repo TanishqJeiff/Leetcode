@@ -20,6 +20,7 @@ My all Progress on LEET CODE
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/TanishqJeiff/Leetcode/tree/master/0268-missing-number) |
+| [0415-add-strings](https://github.com/TanishqJeiff/Leetcode/tree/master/0415-add-strings) |
 ## Binary Search
 |  |
 | ------- |
@@ -32,4 +33,12 @@ My all Progress on LEET CODE
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/TanishqJeiff/Leetcode/tree/master/0268-missing-number) |
+## String
+|  |
+| ------- |
+| [0415-add-strings](https://github.com/TanishqJeiff/Leetcode/tree/master/0415-add-strings) |
+## Simulation
+|  |
+| ------- |
+| [0415-add-strings](https://github.com/TanishqJeiff/Leetcode/tree/master/0415-add-strings) |
 <!---LeetCode Topics End-->
