@@ -7,6 +7,7 @@ My all Progress on LEET CODE
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/TanishqJeiff/Leetcode/tree/master/0268-missing-number) |
+| [0877-stone-game](https://github.com/TanishqJeiff/Leetcode/tree/master/0877-stone-game) |
 | [1480-running-sum-of-1d-array](https://github.com/TanishqJeiff/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 ## Prefix Sum
 |  |
@@ -21,6 +22,7 @@ My all Progress on LEET CODE
 | ------- |
 | [0268-missing-number](https://github.com/TanishqJeiff/Leetcode/tree/master/0268-missing-number) |
 | [0415-add-strings](https://github.com/TanishqJeiff/Leetcode/tree/master/0415-add-strings) |
+| [0877-stone-game](https://github.com/TanishqJeiff/Leetcode/tree/master/0877-stone-game) |
 ## Binary Search
 |  |
 | ------- |
@@ -41,4 +43,20 @@ My all Progress on LEET CODE
 |  |
 | ------- |
 | [0415-add-strings](https://github.com/TanishqJeiff/Leetcode/tree/master/0415-add-strings) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/TanishqJeiff/Leetcode/tree/master/0877-stone-game) |
+## Minimax
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/TanishqJeiff/Leetcode/tree/master/0877-stone-game) |
+## Game Theory
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/TanishqJeiff/Leetcode/tree/master/0877-stone-game) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/TanishqJeiff/Leetcode/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
